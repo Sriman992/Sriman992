@@ -1,4 +1,58 @@
-## Hi there 👋
+# Hi, I'm Sriman Dash 👋
+
+### AI Engineering | Backend Development | Software Engineering
+
+B.Tech student interested in building intelligent applications and reliable software systems.
+
+I enjoy exploring how artificial intelligence, backend engineering, and modern software architecture come together to solve real-world problems.
+
+---
+
+### About Me
+
+- 🎓 B.Tech student focused on software engineering and AI.
+- 🤖 Interested in Machine Learning, Deep Learning and NLP.
+- ⚙️ Building backend applications using Java and Spring Boot.
+- 🧠 Exploring practical applications of AI through Python.
+- 🚀 Continuously learning and building projects.
+
+### Technical Interests
+
+- Artificial Intelligence & Machine Learning
+- Backend Development & Microservices
+- REST API Development
+- Database Management
+- Cloud Computing
+
+### Featured Projects
+
+**AI Resume Analyzer**
+
+An AI-powered application focused on resume analysis and skill extraction.
+
+**Fault-Tolerant Digital Wallet**
+
+A microservices-based digital wallet application built with Spring Boot and PostgreSQL.
+
+[View Project](https://github.com/Sriman992/fault-tolerant-digital-wallet-v2)
+
+### Currently Exploring
+
+- Natural Language Processing
+- Applied AI Engineering
+- Scalable Backend Architecture
+- Cloud Technologies
+
+---
+
+### Connect With Me
+
+- GitHub: [@Sriman992](https://github.com/Sriman992)
+- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/in/sriman-dash-b08654349/)
+
+---
+
+*Building, learning, and improving — one project at a time.*
 
 <!--
 **Sriman992/Sriman992** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
