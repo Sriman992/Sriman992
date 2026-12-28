@@ -7,7 +7,6 @@
   />
 </p>
 
-### AI Engineering | Backend Development | Software Engineering
 
 B.Tech student interested in building intelligent applications and reliable software systems.
 
