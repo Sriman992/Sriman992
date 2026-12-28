@@ -1,4 +1,11 @@
-# Hi, I'm Sriman Dash 👋
+
+<p align="center">
+  <img
+    src="./assets/github-banner.png"
+    width="100%"
+    alt="Sriman Dash | AI Engineering and Software Development"
+  />
+</p>
 
 ### AI Engineering | Backend Development | Software Engineering
 
