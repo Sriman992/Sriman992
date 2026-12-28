@@ -94,16 +94,6 @@ A microservices-based digital wallet application built with Spring Boot and Post
 <h2 align="center">GitHub Statistics</h2>
 
 <div align="center">
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sriman992&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sriman992&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
-
-<h2 align="center">GitHub Statistics</h2>
-
-<div align="center">
   <img src="./profile/stats.svg" height="180" />
   <img src="./profile/top-langs.svg" height="180" />
 </div>
