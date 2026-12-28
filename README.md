@@ -66,7 +66,10 @@ A microservices-based digital wallet application built with Spring Boot and Post
 ### AI & Data Science
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NLP-3776AB?style=for-the-badge"/>
 </p>
 
 ### Backend & Databases
@@ -84,10 +87,9 @@ A microservices-based digital wallet application built with Spring Boot and Post
 ### Currently Learning
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,linux" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
 </p>
 
-- Cloud Architecture
 
 
 <!--
