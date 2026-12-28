@@ -99,6 +99,45 @@ A microservices-based digital wallet application built with Spring Boot and Post
 </div>
 
 
+<h2 align="center">Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AI Resume Analyzer
+
+AI-powered resume analysis application with skill extraction and intelligent resume processing.
+
+**Tech Stack**
+- Python
+- FastAPI
+- Java / Spring Boot
+- PostgreSQL
+
+[View Repository](YOUR_AI_RESUME_REPOSITORY_URL)
+
+</td>
+
+<td width="50%" valign="top">
+
+### Fault-Tolerant Digital Wallet
+
+Microservices-based digital wallet supporting authentication, wallet management and transaction operations.
+
+**Tech Stack**
+- Java 17
+- Spring Boot
+- PostgreSQL
+- Docker
+- JWT
+
+[View Repository](https://github.com/Sriman992/fault-tolerant-digital-wallet-v2)
+
+</td>
+</tr>
+</table>
+
 <!--
 **Sriman992/Sriman992** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
