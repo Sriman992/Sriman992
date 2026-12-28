@@ -115,7 +115,7 @@ AI-powered resume analysis application with skill extraction and intelligent res
 - Java / Spring Boot
 - PostgreSQL
 
-[View Repository](YOUR_AI_RESUME_REPOSITORY_URL)
+[View Repository](https://github.com/Sriman992/AI-Resume-Analyzer)
 
 </td>
 
