@@ -101,10 +101,11 @@ A microservices-based digital wallet application built with Spring Boot and Post
 
 </div>
 
+<h2 align="center">GitHub Statistics</h2>
+
 <div align="center">
-
-  <img src="https://streak-stats.demolab.com?user=Sriman992&theme=github-dark-blue&hide_border=true" />
-
+  <img src="./profile/stats.svg" height="180" />
+  <img src="./profile/top-langs.svg" height="180" />
 </div>
 
 
