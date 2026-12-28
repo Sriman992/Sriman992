@@ -54,6 +54,42 @@ A microservices-based digital wallet application built with Spring Boot and Post
 
 *Building, learning, and improving — one project at a time.*
 
+
+## Technologies & Tools
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,js,mysql" />
+</p>
+
+### AI & Data Science
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" />
+</p>
+
+### Backend & Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,docker" />
+</p>
+
+### Development & Cloud Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,aws" />
+</p>
+
+### Currently Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,linux" />
+</p>
+
+- Cloud Architecture
+
+
 <!--
 **Sriman992/Sriman992** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
