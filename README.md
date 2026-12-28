@@ -8,8 +8,7 @@
 </p>
 
 
-B.Tech student interested in building intelligent applications and reliable software systems.
-
+A B.Tech student interested in building intelligent applications and reliable software systems.
 I enjoy exploring how artificial intelligence, backend engineering, and modern software architecture come together to solve real-world problems.
 
 ---
